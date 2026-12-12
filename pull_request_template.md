@@ -14,18 +14,6 @@ Closes #<!-- issue number -->
 -
 -
 
-## Spec Compliance
-
-<!-- If this PR implements a spec, verify compliance -->
-
-- [ ] No spec required (simple change)
-- [ ] Spec exists at `.project/{issue#}/spec.md`
-- [ ] Spec status is `approved` (or explain why implementing draft/review spec)
-- [ ] Implementation matches spec requirements
-- [ ] Any deviations are documented below
-
-<!-- If there are deviations from spec, explain: -->
-
 ## Testing
 
 <!-- How was this tested? -->
@@ -40,7 +28,6 @@ Closes #<!-- issue number -->
 - [ ] Self-review completed
 - [ ] Documentation updated (if needed)
 - [ ] No unrelated changes included
-- [ ] plan.md steps are checked off
 
 ## Screenshots
 
