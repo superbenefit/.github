@@ -9,50 +9,9 @@ Thank you for your interest in contributing! This guide covers workflows for bot
 3. Make your changes following our conventions
 4. Submit a PR linking the relevant issue
 
-## Spec-Driven Development
+## Specs
 
-We use spec-driven development for complex changes. The workflow has 6 phases:
-
-1. **Start**: Initialize project directory and plan.md from the issue
-2. **Specify**: Define requirements in spec.md (what & why)
-3. **Plan**: Create implementation steps in plan.md (how)
-4. **Implement**: Execute steps, track in progress.md
-5. **PR**: Create pull request with spec compliance
-6. **Sync**: Update GitHub issue with progress
-
-### When to use spec-driven development
-
-- Changes touching multiple files
-- New features or significant refactors
-- Research or exploration tasks
-- Work that takes more than ~30 minutes
-
-### Project files
-
-When using our project-mgmt tooling, you'll work with these files in `.project/{issue#}/`:
-
-| File | Purpose | Created in Phase |
-|------|---------|------------------|
-| `plan.md` | Implementation steps + current phase | Start |
-| `spec.md` | Requirements (what & why, no tech stack) | Specify |
-| `findings.md` | Research discoveries and decisions | Any |
-| `progress.md` | Session log of actions taken | Any |
-
-### Plan.md phase tracking
-
-The `plan.md` file tracks which phase you're in:
-
-```
-**Phase**: specify | plan | implement | pr | review
-```
-
-### Spec.md status tracking
-
-The `spec.md` file tracks approval status:
-
-```
-**Status**: draft | review | approved
-```
+Specs live in the repo they belong to, as GitHub issues in that repo. Link the spec issue from your pull request.
 
 ## For Human Contributors
 
@@ -91,26 +50,14 @@ AI agents (Claude Code, GitHub Copilot, etc.) are welcome contributors! Follow t
 ### Before starting work
 
 1. Read the issue description and any linked specs
-2. Check `.project/` for existing context on the issue
-3. Review `CLAUDE.md` or equivalent project-specific guidance
-4. If `.project/{issue#}/` exists, read plan.md to understand current phase
-
-### During implementation
-
-1. Follow the 6-phase workflow: start → specify → plan → implement → pr → sync
-2. Create plan.md first (start phase), then spec.md (specify phase)
-3. Update plan.md phase field as you progress
-4. Log discoveries to findings.md after research
-5. Log actions and errors to progress.md
-6. Check off completed steps in plan.md
+2. Read the repo's `AGENTS.md` if it has one
 
 ### Creating PRs
 
-1. When implementation steps are complete, move to PR phase
-2. Create branch if not already on one
-3. Commit changes with descriptive messages
-4. Create PR using the template
-5. Link the issue and confirm spec compliance
+1. Create branch if not already on one
+2. Commit changes with descriptive messages
+3. Create PR using the template
+4. Link the issue
 
 ### Submitting changes
 
@@ -118,7 +65,6 @@ AI agents (Claude Code, GitHub Copilot, etc.) are welcome contributors! Follow t
 2. Fill out the PR template (AI-generated summaries are fine)
 3. Reference the spec if one exists
 4. Flag any deviations from the original spec
-5. Run sync phase to update GitHub issue
 
 ### AI-specific conventions
 
